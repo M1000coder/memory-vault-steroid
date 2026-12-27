@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Notes kept",
+  "unit": "notes",
+  "fields": [
+   {
+    "label": "Notes",
+    "default": 340.0
+   },
+   {
+    "label": "Keep percent",
+    "default": 55.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Memory size",
+  "unit": "KB",
+  "fields": [
+   {
+    "label": "Notes",
+    "default": 220.0
+   },
+   {
+    "label": "KB each",
+    "default": 1.8
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Recall hit rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Hits",
+    "default": 76.0
+   },
+   {
+    "label": "Queries",
+    "default": 90.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Stale share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Stale notes",
+    "default": 38.0
+   },
+   {
+    "label": "Notes",
+    "default": 220.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Summary compression",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Original KB",
+    "default": 1800.0
+   },
+   {
+    "label": "Summary KB",
+    "default": 260.0
+   }
+  ],
+  "expr": "(a-b)/a*100"
+ },
+ {
+  "name": "Tags per note",
+  "unit": "tags",
+  "fields": [
+   {
+    "label": "Tags",
+    "default": 660.0
+   },
+   {
+    "label": "Notes",
+    "default": 220.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Review minutes",
+  "unit": "minutes",
+  "fields": [
+   {
+    "label": "Notes",
+    "default": 120.0
+   },
+   {
+    "label": "Notes per minute",
+    "default": 6.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Decision log entries",
+  "unit": "entries",
+  "fields": [
+   {
+    "label": "Weeks",
+    "default": 14.0
+   },
+   {
+    "label": "Decisions weekly",
+    "default": 5.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Duplicate notes",
+  "unit": "notes",
+  "fields": [
+   {
+    "label": "Duplicates",
+    "default": 44.0
+   },
+   {
+    "label": "Merged percent",
+    "default": 80.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Context loaded",
+  "unit": "tokens",
+  "fields": [
+   {
+    "label": "Notes loaded",
+    "default": 28.0
+   },
+   {
+    "label": "Tokens each",
+    "default": 140.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Export chunks",
+  "unit": "chunks",
+  "fields": [
+   {
+    "label": "Notes",
+    "default": 220.0
+   },
+   {
+    "label": "Notes per chunk",
+    "default": 50.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Vault health",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Fresh notes",
+    "default": 182.0
+   },
+   {
+    "label": "Notes total",
+    "default": 220.0
+   }
+  ],
+  "expr": "a/b*100"
+ }
+]
